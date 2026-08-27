@@ -1,0 +1,7 @@
+{
+  "release": "v2.0.0",
+  "invariant": "Legacy customerId requests remain accepted during the V2 migration window",
+  "legacy_field": "customerId",
+  "canonical_field": "accountId",
+  "required_through_release": "v2.0.0"
+}
